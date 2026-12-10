@@ -1,0 +1,5 @@
+# Never commit ledger backups (they contain private payment data)
+*.json
+!manifest.webmanifest
+ledger-backup*
+.DS_Store
